@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit & Mindful Life</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(135deg, #16a085, #27ae60);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #2c3e50;
+      padding: 1rem 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #1abc9c;
+      transition: 0.3s;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      animation: fadeInUp 1s ease-in-out;
+    }
+    h2 {
+      color: #16a085;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #ecf0f1;
+      padding-bottom: 0.3rem;
+    }
+    ul {
+      margin-left: 1.2rem;
+    }
+    ul li {
+      margin-bottom: 0.6rem;
+    }
+    .tip {
+      background: #ecf9f6;
+      padding: 1rem;
+      border-left: 4px solid #16a085;
+      margin-top: 1rem;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 2rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fit & Mindful Life</h1>
+    <p>Train Smart • Eat Well • Live Mindfully</p>
+  </header>
+  <nav>
+    <a href="#train">Gym Training</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#mindfulness">Mindfulness</a>
+  </nav>
+
+  <section id="train">
+    <h2>Gym Training for Your Goal</h2>
+    <ul>
+      <li><strong>Build Muscle:</strong> Focus on compound lifts (bench press, squats, deadlifts), train 4–5 days/week, and progressively increase weight.</li>
+      <li><strong>Lose Fat:</strong> Combine strength training with HIIT cardio, aim for a calorie deficit, and keep workouts intense but short.</li>
+      <li><strong>Improve Endurance:</strong> Prioritize lighter weights with higher reps, include running, cycling, or rowing sessions.</li>
+    </ul>
+    <div class="tip">💡 Tip: Consistency is more important than perfection.</div>
+  </section>
+
+  <section id="nutrition">
+    <h2>Nutrition Tips</h2>
+    <ul>
+      <li>Eat a balanced plate: 40% veggies, 30% protein, 30% healthy carbs.</li>
+      <li>Stay hydrated: 2–3 liters of water daily.</li>
+      <li>Limit processed foods and added sugars.</li>
+      <li>Meal prep to avoid unhealthy last-minute choices.</li>
+    </ul>
+    <div class="tip">💡 Tip: Think of food as fuel for your body and mind.</div>
+  </section>
+
+  <section id="mindfulness">
+    <h2>Mindfulness Practices</h2>
+    <ul>
+      <li>Start your day with 5 minutes of meditation.</li>
+      <li>Write down 3 things you’re grateful for each day.</li>
+      <li>Take mindful breaks away from screens.</li>
+      <li>Listen more attentively in conversations.</li>
+    </ul>
+    <div class="tip">💡 Tip: Mindfulness is a skill — the more you practice, the stronger it gets.</div>
+  </section>
+
+  <footer>
+    <p>© 2025 Fit & Mindful Life | Designed with ❤️ by Hichem</p>
+  </footer>
+</body>
+</html>
